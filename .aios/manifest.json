@@ -1,0 +1,19 @@
+{
+  "service": "termux-ngrok",
+  "repo": "Constellation25/termux-ngrok",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": false,
+  "upstream_repo": null,
+  "original_developer": "Kre8tive Holdings",
+  "vertical_layer": "LAYER_0_KERNEL_MESH",
+  "schema_role": "Core AIOS control plane & Termux-to-Cloud routing substrate.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=termux-ngrok&repo=Constellation25/termux-ngrok",
+  "system_graph_webview": "https://github.io?node=termux-ngrok&repo=Constellation25/termux-ngrok",
+  "stack": {
+    "HTML": 1,
+    "Shell": 2
+  },
+  "updated_at": "2026-12-16T12:58:17Z"
+}

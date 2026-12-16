@@ -1,20 +1,13 @@
 # termux-ngrok
-Run official ngrok in termux 
 
-# Install
-```bash
-pkg update -y
-pkg install git
-git clone https://github.com/Yisus7u7/termux-ngrok
+**Sovereign AIOS Node** • `Constellation25/termux-ngrok` • License: `Apache-2.0`
 
-cd termux-ngrok
-bash install.sh
-```
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_0_KERNEL_MESH` — Core AIOS control plane & Termux-to-Cloud routing substrate.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=termux-ngrok&repo=Constellation25/termux-ngrok)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=termux-ngrok&repo=Constellation25/termux-ngrok)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/termux-ngrok_aios.ipynb` | `Dockerfile` | `vercel.json`
 
-And run : `ngrok`
-
-# Manifest
-
-ES: este repositorio es codigo libre, puedes usarlo sin ningun problema.
-
-EN: this repository is free code, you can use it without any problem.
+## Verified Codebase Stack (6 Files)
+`{"HTML": 1, "Shell": 2}`

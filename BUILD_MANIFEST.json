@@ -1,0 +1,11 @@
+{
+  "node": "termux-ngrok",
+  "repo": "Constellation25/termux-ngrok",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/termux-ngrok_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 6,
+  "ts": "2026-12-16T12:58:17Z"
+}
